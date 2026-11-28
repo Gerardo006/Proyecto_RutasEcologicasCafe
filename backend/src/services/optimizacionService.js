@@ -43,14 +43,25 @@ async function evaluarRutas(origen, destino, perfilProducto) {
   }
 
   const rutas = await obtenerRutasAlternativas(origen, destino);
-  // Pesos por producto (opcional). Si el perfil no los declara, se usan los globales.
-  const pesos = perfilProducto.pesosOptimizacion ?? PESOS;
+  return evaluarListaDeRutas(rutas, perfilProducto);
+}
 
 /**
  * Evalúa una lista de rutas ya obtenidas (de OSRM o calculadas con Dijkstra),
  * les asigna el puntaje ecológico y las ordena con MergeSort.
+ *
+ * @param {Array<Object>} rutas
+ * @param {Object} perfilProducto  Perfil del producto (ver data/productos/cafe.js).
+ *                                 OBLIGATORIO: el controller debe inyectarlo.
  */
-async function evaluarListaDeRutas(rutas, producto = 'cafe') {
+async function evaluarListaDeRutas(rutas, perfilProducto) {
+  if (!perfilProducto) {
+    throw new Error('evaluarListaDeRutas: se requiere perfilProducto (ver productoService.cargarPerfil)');
+  }
+
+  // Pesos por producto (opcional). Si el perfil no los declara, se usan los globales.
+  const pesos = perfilProducto.pesosOptimizacion ?? PESOS;
+
   const rutasEvaluadas = await Promise.all(
     rutas.map((ruta) => evaluarRutaIndividual(ruta, perfilProducto))
   );
@@ -186,4 +197,4 @@ function promedio(lista) {
   return lista.reduce((a, b) => a + b, 0) / lista.length;
 }
 
-module.exports = { evaluarRutas, PESOS };
+module.exports = { evaluarRutas, evaluarListaDeRutas, PESOS };
