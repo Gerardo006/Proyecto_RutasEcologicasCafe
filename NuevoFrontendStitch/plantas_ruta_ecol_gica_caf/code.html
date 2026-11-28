@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-container": "#8bbaa2", "on-error-container": "#93000a", "surface-dim": "#d2ddd5", "on-primary": "#ffffff", "on-tertiary-fixed-variant": "#185039", "on-secondary-fixed-variant": "#832700", "error-container": "#ffdad6", "inverse-primary": "#a1d1b8", "secondary-fixed": "#ffdbd0", "primary-fixed": "#bdedd3", "tertiary": "#003422", "primary-fixed-dim": "#a1d1b8", "on-tertiary-fixed": "#002114", "on-tertiary": "#ffffff", "tertiary-fixed": "#b6efd0", "surface-tint": "#3b6752", "outline-variant": "#c0c8c2", "tertiary-container": "#134c35", "secondary": "#a33d17", "on-secondary-container": "#6c1e00", "secondary-fixed-dim": "#ffb59d", "inverse-surface": "#29332d", "on-surface": "#141e19", "surface": "#f2fcf4", "surface-container-highest": "#dbe5dd", "outline": "#717973", "surface-variant": "#dbe5dd", "on-surface-variant": "#414944", "surface-container": "#e6f0e9", "background": "#f2fcf4", "on-primary-fixed": "#002114", "error": "#ba1a1a", "surface-container-lowest": "#ffffff", "on-background": "#141e19", "primary": "#023423", "on-tertiary-container": "#84bb9e", "on-secondary": "#ffffff", "surface-container-low": "#ecf6ee", "on-primary-fixed-variant": "#224f3c", "primary-container": "#1e4b38", "surface-container-high": "#e0ebe3", "on-error": "#ffffff", "on-secondary-fixed": "#390c00", "inverse-on-surface": "#e9f3eb", "tertiary-fixed-dim": "#9ad3b4", "surface-bright": "#f2fcf4", "secondary-container": "#fc7f54" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "space-md": "1rem", "gutter-desktop": "1.5rem", "margin-desktop": "2rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "margin": "1rem", "space-xs": "0.25rem", "gutter": "1rem" }, "fontFamily": { "label-sm": [ "Inter" ], "headline-xl-mobile": [ "Plus Jakarta Sans" ], "headline-xl": [ "Plus Jakarta Sans" ], "headline-md": [ "Plus Jakarta Sans" ], "headline-lg-mobile": [ "Plus Jakarta Sans" ], "body-md": [ "Inter" ], "headline-lg": [ "Plus Jakarta Sans" ], "label-lg": [ "Inter" ], "label-md": [ "Inter" ], "headline-sm": [ "Plus Jakarta Sans" ], "body-lg": [ "Inter" ], "body-sm": [ "Inter" ] }, "fontSize": { "label-sm": [ "11px", { "lineHeight": "14px", "fontWeight": "500" } ], "headline-xl-mobile": [ "28px", { "lineHeight": "36px", "fontWeight": "700" } ], "headline-xl": [ "36px", { "lineHeight": "44px", "fontWeight": "700" } ], "headline-md": [ "20px", { "lineHeight": "28px", "fontWeight": "600" } ], "headline-lg-mobile": [ "22px", { "lineHeight": "30px", "fontWeight": "600" } ], "body-md": [ "15px", { "lineHeight": "22px", "fontWeight": "400" } ], "headline-lg": [ "28px", { "lineHeight": "36px", "fontWeight": "700" } ], "label-lg": [ "14px", { "lineHeight": "20px", "fontWeight": "600" } ], "label-md": [ "12px", { "lineHeight": "16px", "fontWeight": "600" } ], "headline-sm": [ "16px", { "lineHeight": "24px", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "body-sm": [ "13px", { "lineHeight": "18px", "fontWeight": "400" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased min-h-screen"><aside class="fixed left-0 top-0 h-screen w-[260px] bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_4px_16px_-2px_rgba(22,54,40,0.06)]"><div class="flex flex-col"><div class="h-20 px-space-md flex items-center gap-space-sm"><img alt="Logo Ruta Ecológica Café" class="h-9 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3Gr_hzM_FIXTg_QBL1xXpQimeQTCUguRZjLybt8EGt8C72g2wIx8DF73KrjT5DnarGWT28eeFS43UFs4ydFhFgmLTQk_B33lvAQ_H4XfwQ1wrvE7_SBx4abny1LqalpEPIfv0cDPea9-9-kZeLJds0RRSHSBP0wey_tkTOvl10LQfYtlCZay8sZTTr7LlDua29xGGBXONG3I2Jm20mnqHck2W7qaJxQdxodk5nGc"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-primary tracking-tight truncate">Ruta Ecológica Café</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Provincia de Loja</span></div></div><div class="px-space-md pt-space-md"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider px-space-sm mb-space-xs block">Operación Logística</span><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-sm"><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="planificar-ruta" href="#">Planificar ruta</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="fincas" href="#">Fincas</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="plantas" href="#">Plantas</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="historial" href="#">Historial</a></nav></div></div><div class="p-space-md bg-surface-container-low"><div class="bg-surface-container-lowest rounded-lg p-space-sm shadow-sm flex items-start gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px] mt-0.5 flex-shrink-0">route</span><div class="flex flex-col flex-1 min-w-0"><div class="flex items-center justify-between gap-space-xs"><span class="font-label-sm text-label-sm text-primary font-semibold truncate">Red Vial Loja</span><span class="inline-flex items-center px-1.5 py-0.5 rounded-full text-[10px] font-medium bg-[#DCFCE7] text-[#15803D]"><span class="w-1.5 h-1.5 rounded-full bg-[#16A34A] mr-1"></span>Activa</span></div><div class="flex items-center justify-between mt-1 text-on-surface-variant"><span class="font-label-sm text-label-sm text-outline truncate">OSRM / Dijkstra v2.4</span><span class="material-symbols-outlined text-[14px] text-outline" title="Motor de enrutamiento topográfico abierto">info</span></div></div></div></div></aside><div class="pl-[260px] min-h-screen flex flex-col"><main class="relative w-full flex-1 bg-surface"><div class="flex flex-col w-full h-[calc(100vh-0px)] overflow-hidden">
+<div class="flex flex-1 w-full h-full overflow-hidden">
+<!-- COLUMNA IZQUIERDA: Listado y Gestión de Plantas (42% ancho desktop) -->
+<section class="w-full lg:w-[42%] xl:w-[40%] flex flex-col h-full bg-surface-container-lowest shadow-[0_4px_24px_-2px_rgba(22,54,40,0.07)] z-20 relative overflow-hidden">
+<!-- 1. Encabezado de Columna -->
+<div class="p-space-lg pb-space-md flex flex-col gap-space-sm bg-surface-container-lowest shrink-0">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-10 h-10 rounded-xl bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">factory</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h1 class="font-headline-md text-headline-md text-primary tracking-tight">Centros de Valorización</h1>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-secondary-fixed text-on-secondary-fixed-variant">
+                  5 Activas
+                </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">
+                Centros de acopio, compostaje, biofertilizantes y biogás • Provincia de Loja
+              </p>
+</div>
+</div>
+<!-- Botón Desplegable Agregar Planta -->
+<div class="relative inline-block text-left" id="dropdown-wrapper">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-lg bg-secondary text-on-secondary font-label-lg text-label-lg shadow-sm hover:bg-secondary/90 transition-all active:scale-[0.98]" id="btn-add-plant">
+<span class="material-symbols-outlined text-[18px]">add_business</span>
+<span>+ Agregar planta</span>
+<span class="material-symbols-outlined text-[18px] ml-0.5">expand_more</span>
+</button>
+<div class="hidden absolute right-0 mt-2 w-56 rounded-xl bg-surface-container-lowest shadow-[0_12px_32px_-4px_rgba(22,54,40,0.16)] p-1.5 z-50" id="add-plant-menu">
+<button class="w-full text-left flex items-center gap-2.5 px-3 py-2.5 rounded-lg hover:bg-surface-container text-on-surface text-label-md font-label-md transition-colors" onclick="toggleModal('modal-form')">
+<span class="material-symbols-outlined text-secondary text-[20px]">edit_note</span>
+<div>
+<div class="font-semibold text-primary">Llenar formulario</div>
+<div class="text-[11px] text-on-surface-variant font-normal">Registro técnico de biomasa</div>
+</div>
+</button>
+<button class="w-full text-left flex items-center gap-2.5 px-3 py-2.5 rounded-lg hover:bg-surface-container text-on-surface text-label-md font-label-md transition-colors" onclick="activateMapPinPlacement()">
+<span class="material-symbols-outlined text-primary text-[20px]">pin_drop</span>
+<div>
+<div class="font-semibold text-primary">Desde el mapa</div>
+<div class="text-[11px] text-on-surface-variant font-normal">Tocar coordenadas de planta</div>
+</div>
+</button>
+</div>
+</div>
+</div>
+<!-- Banner de Confirmación Operativa -->
+<div class="flex items-center justify-between px-3 py-2 rounded-lg bg-surface-container-low text-primary">
+<div class="flex items-center gap-2 min-w-0">
+<span class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse shrink-0"></span>
+<span class="font-label-sm text-label-sm truncate font-medium">Planta BioLoja Catamayo operativa con capacidad disponible</span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant shrink-0 pl-2">Hoy 06:00 - 15:00</span>
+</div>
+<!-- 2. Buscador y Filtros -->
+<div class="flex flex-col gap-2 pt-1">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full pl-9 pr-3 py-2 bg-surface-container rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:shadow-inner transition-all" placeholder="Buscar por nombre, cantón, tipo de proceso..." type="text"/>
+</div>
+<!-- Filtros de Cantón -->
+<div class="flex items-center gap-1.5 overflow-x-auto pb-1 -mx-1 px-1 text-label-sm font-label-sm no-scrollbar">
+<button class="px-2.5 py-1 rounded-full bg-primary-container text-on-primary font-medium shrink-0 shadow-xs">Todas (5)</button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant shrink-0 transition-colors">Catamayo</button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant shrink-0 transition-colors">Loja Cantón</button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant shrink-0 transition-colors">Vilcabamba / Malacatos</button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant shrink-0 transition-colors">Chaguarpamba</button>
+</div>
+<!-- Chips de Proceso -->
+<div class="flex items-center gap-1.5 overflow-x-auto pb-0.5 text-[11px] text-on-surface-variant font-label-sm">
+<span class="text-outline uppercase text-[10px] tracking-wider shrink-0 mr-1">Proceso:</span>
+<button class="px-2 py-0.5 rounded-md bg-secondary-fixed/50 hover:bg-secondary-fixed text-on-secondary-fixed-variant shrink-0 transition-colors font-medium">Compostaje &amp; Abonos</button>
+<button class="px-2 py-0.5 rounded-md bg-surface-container-low hover:bg-surface-container text-on-surface-variant shrink-0 transition-colors">Biogás &amp; Biol</button>
+<button class="px-2 py-0.5 rounded-md bg-surface-container-low hover:bg-surface-container text-on-surface-variant shrink-0 transition-colors">Lombricultura</button>
+</div>
+</div>
+</div>
+<!-- 3. Tarjetas de Plantas Registradas (Scroll vertical) -->
+<div class="flex-1 overflow-y-auto px-space-lg pb-space-xl flex flex-col gap-space-sm bg-surface-container-low/40">
+<!-- Tarjeta 1: Seleccionada / Activa -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-[0_4px_16px_-2px_rgba(22,54,40,0.1)] relative transition-all group">
+<div class="absolute left-0 top-3 bottom-3 w-1 bg-secondary rounded-r"></div>
+<div class="pl-2">
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-1.5 flex-wrap">
+<h2 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">BioLoja Planta Central</h2>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-label-sm bg-[#DCFCE7] text-[#15803D]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#16A34A]"></span>
+                    3,500 kg/día recepción
+                  </span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">location_on</span>
+                  Catamayo • Altitud 1,230 msnm • A 42.8 km de Vilcabamba
+                </p>
+</div>
+<div class="flex items-center gap-1 shrink-0">
+<button class="p-1.5 text-on-surface-variant hover:text-primary rounded-lg hover:bg-surface-container transition-colors" title="Editar planta">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-error rounded-lg hover:bg-error-container/30 transition-colors" onclick="confirmDelete('BioLoja Planta Central')" title="Eliminar registro">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Resumen Técnico -->
+<div class="mt-3 p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] mt-0.5 shrink-0">recycling</span>
+<span class="font-body-sm text-body-sm text-on-surface">Compostaje acelerado y extracción de lixiviados de pulpa de café</span>
+</div>
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant pt-1">
+<span class="flex items-center gap-1.5 truncate">
+<span class="material-symbols-outlined text-[15px] text-outline">badge</span>
+                  Ing. Mateo Cárdenas
+                </span>
+<span class="text-primary font-medium shrink-0">Turno: 06:00 - 15:00</span>
+</div>
+</div>
+<!-- Estado de vía de acceso y Acciones -->
+<div class="mt-3 flex items-center justify-between gap-2 flex-wrap pt-1">
+<div class="flex items-center gap-1.5 text-label-sm font-label-sm text-[#15803D]">
+<span class="w-2 h-2 rounded-full bg-[#16A34A] shrink-0"></span>
+<span class="truncate">Troncal pavimentada (Tránsito pesado)</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface text-label-sm font-label-sm flex items-center gap-1 transition-colors" onclick="panToPlant(-4.0152, -79.3581, 'BioLoja Planta Central')">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Ver en mapa</span>
+</button>
+<a class="px-3 py-1.5 rounded-lg bg-primary-container text-on-primary text-label-sm font-label-sm font-medium flex items-center gap-1.5 hover:bg-primary transition-all shadow-xs" href="#">
+<span class="material-symbols-outlined text-[16px]">alt_route</span>
+<span>Trazar ruta</span>
+</a>
+</div>
+</div>
+</div>
+</article>
+<!-- Tarjeta 2: Biofertilizantes del Sur -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all group">
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-1.5 flex-wrap">
+<h2 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Planta Biofertilizantes del Sur</h2>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-label-sm bg-surface-container-highest text-primary">
+                  1,200 kg/día • 850 disp. hoy
+                </span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">location_on</span>
+                Malacatos (Sector El Carmen) • Altitud 1,510 msnm
+              </p>
+</div>
+<div class="flex items-center gap-1 shrink-0">
+<button class="p-1.5 text-on-surface-variant hover:text-primary rounded-lg hover:bg-surface-container transition-colors" title="Editar">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-error rounded-lg hover:bg-error-container/30 transition-colors" onclick="confirmDelete('Planta Biofertilizantes del Sur')" title="Eliminar">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<div class="mt-2.5 p-2 rounded-lg bg-surface-container-low/70 flex flex-col gap-1">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[17px] mt-0.5 shrink-0">compost</span>
+<span class="font-body-sm text-body-sm text-on-surface">Biofábrica comunitaria de abonos orgánicos fermentados (Bokashi)</span>
+</div>
+<div class="text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">groups</span>
+              Asociación Agroecológica SurLoja
+            </div>
+</div>
+<div class="mt-3 flex items-center justify-between gap-2 pt-1">
+<div class="flex items-center gap-1.5 text-label-sm font-label-sm text-[#15803D]">
+<span class="w-2 h-2 rounded-full bg-[#16A34A]"></span>
+<span>Vía asfaltada en buen estado</span>
+</div>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface text-label-sm font-label-sm flex items-center gap-1 transition-colors" onclick="panToPlant(-4.2180, -79.2590, 'Biofertilizantes del Sur')">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Ver en mapa</span>
+</button>
+</div>
+</article>
+<!-- Tarjeta 3: EcoCompost Paso Cajanuma -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all group">
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-1.5 flex-wrap">
+<h2 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">EcoCompost Paso Cajanuma</h2>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-label-sm bg-surface-container-highest text-primary">
+                  800 kg/día
+                </span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">location_on</span>
+                Paso Cajanuma km 14 • Altitud 2,100 msnm
+              </p>
+</div>
+<div class="flex items-center gap-1 shrink-0">
+<button class="p-1.5 text-on-surface-variant hover:text-primary rounded-lg hover:bg-surface-container transition-colors" title="Editar">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-error rounded-lg hover:bg-error-container/30 transition-colors" onclick="confirmDelete('EcoCompost Paso Cajanuma')" title="Eliminar">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<div class="mt-2.5 p-2 rounded-lg bg-surface-container-low/70 flex flex-col gap-1">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] mt-0.5 shrink-0">nature</span>
+<span class="font-body-sm text-body-sm text-on-surface">Lombricultura y humus a partir de pulpa y mucílago de café</span>
+</div>
+<div class="text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">person</span>
+              Lic. Fernando Carrión
+            </div>
+</div>
+<div class="mt-3 flex items-center justify-between gap-2 pt-1">
+<div class="flex items-center gap-1.5 text-label-sm font-label-sm text-[#B45309]">
+<span class="w-2 h-2 rounded-full bg-[#D97706]"></span>
+<span>Alerta neblina alta • Vía sinuosa</span>
+</div>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface text-label-sm font-label-sm flex items-center gap-1 transition-colors" onclick="panToPlant(-4.0890, -79.2020, 'EcoCompost Paso Cajanuma')">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Ver en mapa</span>
+</button>
+</div>
+</article>
+<!-- Tarjeta 4: Biogás & Energía Verde Loja -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all group">
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-1.5 flex-wrap">
+<h2 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Biogás &amp; Energía Verde Loja</h2>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-label-sm bg-[#DCFCE7] text-[#15803D]">
+                  5,000 kg/día recepción
+                </span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">location_on</span>
+                Parque Industrial Loja • Altitud 2,060 msnm
+              </p>
+</div>
+<div class="flex items-center gap-1 shrink-0">
+<button class="p-1.5 text-on-surface-variant hover:text-primary rounded-lg hover:bg-surface-container transition-colors" title="Editar">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-error rounded-lg hover:bg-error-container/30 transition-colors" onclick="confirmDelete('Biogás &amp; Energía Verde Loja')" title="Eliminar">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<div class="mt-2.5 p-2 rounded-lg bg-surface-container-low/70 flex flex-col gap-1">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[17px] mt-0.5 shrink-0">bolt</span>
+<span class="font-body-sm text-body-sm text-on-surface">Biodigestores anaeróbicos para biogás y biol concentrado</span>
+</div>
+<div class="text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">domain</span>
+              Consorcio BioEnergía Loja
+            </div>
+</div>
+<div class="mt-3 flex items-center justify-between gap-2 pt-1">
+<div class="flex items-center gap-1.5 text-label-sm font-label-sm text-[#15803D]">
+<span class="w-2 h-2 rounded-full bg-[#16A34A]"></span>
+<span>Vía pavimentada urbana</span>
+</div>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface text-label-sm font-label-sm flex items-center gap-1 transition-colors" onclick="panToPlant(-3.9780, -79.2140, 'Biogás &amp; Energía Verde Loja')">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Ver en mapa</span>
+</button>
+</div>
+</article>
+<!-- Tarjeta 5: BioFábrica Chaguarpamba (Secundaria) -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all group">
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-1.5 flex-wrap">
+<h2 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">BioFábrica AgroNorte Chaguarpamba</h2>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-label-sm bg-surface-container-highest text-primary">
+                  1,500 kg/día
+                </span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">location_on</span>
+                Chaguarpamba Central • Altitud 1,050 msnm
+              </p>
+</div>
+<div class="flex items-center gap-1 shrink-0">
+<button class="p-1.5 text-on-surface-variant hover:text-primary rounded-lg hover:bg-surface-container transition-colors" title="Editar">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-error rounded-lg hover:bg-error-container/30 transition-colors" onclick="confirmDelete('BioFábrica AgroNorte')" title="Eliminar">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<div class="mt-2.5 p-2 rounded-lg bg-surface-container-low/70 flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[17px] mt-0.5 shrink-0">grain</span>
+<span class="font-body-sm text-body-sm text-on-surface">Compostaje de pulpa fresca y cascarilla de café de exportación</span>
+</div>
+<div class="mt-3 flex items-center justify-between gap-2 pt-1">
+<div class="flex items-center gap-1.5 text-label-sm font-label-sm text-[#15803D]">
+<span class="w-2 h-2 rounded-full bg-[#16A34A]"></span>
+<span>Acceso sobre vía Panamericana</span>
+</div>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface text-label-sm font-label-sm flex items-center gap-1 transition-colors" onclick="panToPlant(-3.8750, -79.6450, 'BioFábrica AgroNorte')">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Ver en mapa</span>
+</button>
+</div>
+</article>
+</div>
+</section>
+<!-- COLUMNA DERECHA: Mapa Cartográfico de la Provincia de Loja con Marcadores Terracota -->
+<main class="hidden lg:flex flex-1 h-full relative overflow-hidden bg-[#e5ece7]">
+<!-- Fondo Cartográfico Base con data-location -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center pointer-events-none opacity-40 mix-blend-multiply" data-location="Catamayo, Loja, Ecuador" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBDWvUxok011A9VjPH4dtzRxEPgz9NrXTjwYovfsEcCIWTAnNucRRM57yoCm55ImtDKdvbzRD9WNqaxxm1OKkRpSyJ1xZlcZHiIOlPUU7hxpg9EtT2ga3Xfu-gNqyIUrabzCrql1MYtGx0oNGgV5r4xFFMq1rMMKwW3wKvkXwCQkZagBp8UKuqzFoOwE2SzNATLZYOX0HJx2m67KDTiXG78dHKzzi6Dsrf32srDul8')"></div>
+<!-- Representación Topográfica y Carreteras SVG de la Red de Loja -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none stroke-primary/30" xmlns="http://www.w3.org/2000/svg">
+<!-- Curvas de nivel topográficas sutiles -->
+<path class="opacity-40" d="M-50,200 Q200,100 450,300 T900,150 T1400,400" fill="none" stroke-dasharray="4,6" stroke-width="1.5"></path>
+<path class="opacity-40" d="M-50,350 Q300,200 650,450 T1200,280 T1600,600" fill="none" stroke-dasharray="4,6" stroke-width="1.5"></path>
+<path class="opacity-30" d="M-50,550 Q400,400 800,600 T1300,450 T1700,750" fill="none" stroke-dasharray="4,6" stroke-width="1.5"></path>
+<path class="opacity-30" d="M100,-50 Q450,250 500,650 T450,1100" fill="none" stroke-dasharray="2,4" stroke-width="1"></path>
+<!-- Troncal Vial Catamayo - Loja (Línea Continua) -->
+<path class="drop-shadow-sm" d="M 230,280 C 320,310 410,340 520,380 S 680,480 720,530" fill="none" stroke="#1e4b38" stroke-linecap="round" stroke-width="4.5"></path>
+<path d="M 230,280 C 320,310 410,340 520,380 S 680,480 720,530" fill="none" stroke="#ffffff" stroke-dasharray="8,6" stroke-width="1.5"></path>
+<!-- Ramal Loja - Cajanuma - Malacatos - Vilcabamba -->
+<path d="M 520,380 C 580,490 620,620 670,720 S 710,830 760,920" fill="none" stroke="#1e4b38" stroke-linecap="round" stroke-width="4"></path>
+<path d="M 520,380 C 580,490 620,620 670,720 S 710,830 760,920" fill="none" stroke="#bdedd3" stroke-dasharray="6,6" stroke-width="1.5"></path>
+<!-- Carreteras secundarias y ramales de fincas (Línea Discontinua) -->
+<path d="M 230,280 Q 180,180 120,150" fill="none" stroke="#a33d17" stroke-dasharray="5,5" stroke-width="2.5"></path>
+<path d="M 670,720 Q 560,760 480,820" fill="none" stroke="#717973" stroke-dasharray="4,4" stroke-width="2"></path>
+<path d="M 720,530 Q 820,500 900,480" fill="none" stroke="#717973" stroke-dasharray="4,4" stroke-width="2"></path>
+</svg>
+<!-- HUD Superior: Capas, Búsqueda Geográfica y Controles de Navegación -->
+<div class="absolute top-space-md left-space-md right-space-md flex items-center justify-between pointer-events-none z-30">
+<!-- Selector de Capas Cartográficas -->
+<div class="pointer-events-auto bg-surface-container-lowest/95 backdrop-blur-md rounded-xl p-1 shadow-[0_4px_16px_-2px_rgba(22,54,40,0.12)] flex items-center gap-1 border-0">
+<button class="px-3 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm font-medium flex items-center gap-1.5 shadow-xs">
+<span class="material-symbols-outlined text-[16px]">terrain</span>
+<span>Relieve / Topográfico</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm flex items-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[16px]">satellite_alt</span>
+<span>Satelital</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm flex items-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[16px]">alt_route</span>
+<span>Red Vial Rural</span>
+</button>
+</div>
+<!-- Indicador de Biomasa Total en Tránsito y Controles Zoom -->
+<div class="flex items-center gap-2 pointer-events-auto">
+<div class="bg-surface-container-lowest/95 backdrop-blur-md px-3.5 py-1.5 rounded-xl shadow-[0_4px_16px_-2px_rgba(22,54,40,0.12)] flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">local_shipping</span>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase font-label-sm text-outline tracking-wider">Capacidad Loja</span>
+<span class="font-headline-sm text-[13px] text-primary font-semibold leading-tight">12,000 kg/día global</span>
+</div>
+</div>
+<div class="flex flex-col bg-surface-container-lowest/95 backdrop-blur-md rounded-xl shadow-[0_4px_16px_-2px_rgba(22,54,40,0.12)] overflow-hidden">
+<button class="p-2 hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors" title="Acercar mapa">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+<div class="h-[1px] bg-surface-container"></div>
+<button class="p-2 hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors" title="Alejar mapa">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<div class="h-[1px] bg-surface-container"></div>
+<button class="p-2 hover:bg-surface-container text-primary flex items-center justify-center transition-colors" title="Mi ubicación">
+<span class="material-symbols-outlined text-[18px]">my_location</span>
+</button>
+</div>
+</div>
+</div>
+<!-- MAPA: PINES / MARCADORES TERRACOTA Y FINCAS ASOCIADAS -->
+<!-- 1. Marcador Activo Principal: BioLoja Planta Central (Catamayo) -->
+<div class="absolute left-[230px] top-[280px] -translate-x-1/2 -translate-y-1/2 z-40 group cursor-pointer">
+<!-- Halo pulsante de selección -->
+<div class="absolute -inset-3 rounded-full bg-secondary-container/40 animate-ping pointer-events-none"></div>
+<div class="absolute -inset-1.5 rounded-full bg-secondary/30 pointer-events-none"></div>
+<!-- Pin Terracota / Óxido -->
+<div class="relative w-12 h-12 rounded-2xl bg-secondary text-on-secondary shadow-[0_8px_20px_rgba(163,61,23,0.4)] flex items-center justify-center transition-transform hover:scale-110">
+<span class="material-symbols-outlined text-[26px]">factory</span>
+<span class="absolute -top-1 -right-1 w-3.5 h-3.5 bg-emerald-500 rounded-full ring-2 ring-white"></span>
+</div>
+<!-- Etiqueta Flotante Siempre Visible -->
+<div class="absolute left-1/2 -translate-x-1/2 top-13 bg-surface-container-lowest/95 backdrop-blur-md px-2.5 py-1 rounded-md shadow-md text-primary font-label-sm text-[11px] whitespace-nowrap font-bold flex items-center gap-1 border-0">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+          BioLoja Planta Central
+        </div>
+<!-- TARJETA POPUP / DETALLE FLOTANTE EXPANDIDO -->
+<div class="absolute left-14 top-[-60px] w-72 bg-surface-container-lowest rounded-2xl p-4 shadow-[0_16px_36px_-6px_rgba(22,54,40,0.22)] z-50 flex flex-col gap-2.5 pointer-events-auto">
+<div class="flex items-start justify-between">
+<div>
+<div class="inline-flex items-center gap-1 text-[10px] uppercase font-label-sm tracking-wider text-secondary font-bold">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+                Planta Operativa
+              </div>
+<h3 class="font-headline-sm text-headline-sm text-primary leading-tight">BioLoja Catamayo</h3>
+<p class="text-[11px] text-outline font-label-sm mt-0.5">Coord: -4.0152, -79.3581</p>
+</div>
+<span class="p-1 rounded-md bg-secondary-fixed/50 text-on-secondary-fixed-variant text-[11px] font-bold">
+              1,230 msnm
+            </span>
+</div>
+<div class="grid grid-cols-2 gap-2 p-2 rounded-lg bg-surface-container-low text-label-sm font-label-sm">
+<div class="flex flex-col">
+<span class="text-[10px] text-outline uppercase">Capacidad Día</span>
+<span class="font-bold text-primary text-[13px]">3,500 kg</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-outline uppercase">Disponible Hoy</span>
+<span class="font-bold text-emerald-700 text-[13px]">1,850 kg</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 text-[11px] text-on-surface-variant font-body-sm bg-surface-container/60 p-2 rounded-lg">
+<span class="material-symbols-outlined text-secondary text-[16px] shrink-0">alarm_on</span>
+<span>Descarga recomendada: <strong>06:00 - 14:00</strong> para control de fermentación.</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-2 px-2.5 rounded-lg bg-secondary text-on-secondary text-label-sm font-label-sm font-semibold hover:bg-secondary/90 transition-all text-center flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[15px]">route</span>
+<span>Ruta desde finca</span>
+</button>
+<button class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary transition-colors" title="Ver ficha técnica">
+<span class="material-symbols-outlined text-[18px]">info</span>
+</button>
+</div>
+</div>
+</div>
+<!-- 2. Marcador: Biogás & Energía Verde Loja (Parque Industrial) -->
+<div class="absolute left-[520px] top-[380px] -translate-x-1/2 -translate-y-1/2 z-35 group cursor-pointer">
+<div class="w-10 h-10 rounded-xl bg-secondary text-on-secondary shadow-md flex items-center justify-center transition-transform hover:scale-110">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 top-11 bg-surface-container-lowest/90 backdrop-blur-sm px-2 py-0.5 rounded shadow text-primary font-label-sm text-[10px] whitespace-nowrap">
+          Biogás Loja (5,000 kg)
+        </div>
+</div>
+<!-- 3. Marcador: EcoCompost Paso Cajanuma -->
+<div class="absolute left-[630px] top-[540px] -translate-x-1/2 -translate-y-1/2 z-35 group cursor-pointer">
+<div class="w-10 h-10 rounded-xl bg-secondary text-on-secondary shadow-md flex items-center justify-center transition-transform hover:scale-110">
+<span class="material-symbols-outlined text-[20px]">recycling</span>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 top-11 bg-surface-container-lowest/90 backdrop-blur-sm px-2 py-0.5 rounded shadow text-primary font-label-sm text-[10px] whitespace-nowrap">
+          EcoCompost Cajanuma
+        </div>
+</div>
+<!-- 4. Marcador: Planta Biofertilizantes del Sur (Malacatos) -->
+<div class="absolute left-[670px] top-[720px] -translate-x-1/2 -translate-y-1/2 z-35 group cursor-pointer">
+<div class="w-10 h-10 rounded-xl bg-secondary text-on-secondary shadow-md flex items-center justify-center transition-transform hover:scale-110">
+<span class="material-symbols-outlined text-[20px]">compost</span>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 top-11 bg-surface-container-lowest/90 backdrop-blur-sm px-2 py-0.5 rounded shadow text-primary font-label-sm text-[10px] whitespace-nowrap">
+          Biofertilizantes Sur (Malacatos)
+        </div>
+</div>
+<!-- 5. Marcador: Fincas de Referencia (Verde Forestal para coherencia con Screen 2) -->
+<div class="absolute left-[760px] top-[860px] -translate-x-1/2 -translate-y-1/2 z-30 group cursor-pointer opacity-80 hover:opacity-100">
+<div class="w-7 h-7 rounded-lg bg-primary text-on-primary shadow flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">coffee</span>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 top-8 bg-surface-container-lowest/90 px-1.5 py-0.5 rounded text-outline font-label-sm text-[9px] whitespace-nowrap">
+          Finca Vilcabamba
+        </div>
+</div>
+<div class="absolute left-[340px] top-[450px] -translate-x-1/2 -translate-y-1/2 z-30 group cursor-pointer opacity-80 hover:opacity-100">
+<div class="w-7 h-7 rounded-lg bg-primary text-on-primary shadow flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">coffee</span>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 top-8 bg-surface-container-lowest/90 px-1.5 py-0.5 rounded text-outline font-label-sm text-[9px] whitespace-nowrap">
+          Finca El Porvenir
+        </div>
+</div>
+<!-- Marcador interactivo simulado 'Arrastra el pin para ubicar nueva planta' -->
+<div class="hidden absolute left-[430px] top-[220px] -translate-x-1/2 -translate-y-1/2 z-50 flex-col items-center" id="interactive-pin-prompt">
+<div class="px-3 py-1.5 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm shadow-xl flex items-center gap-2 mb-1 animate-bounce">
+<span class="material-symbols-outlined text-secondary-container text-[16px]">touch_app</span>
+<span>Haz clic para fijar la nueva planta</span>
+<button class="text-on-primary/70 hover:text-on-primary" onclick="deactivateMapPinPlacement()">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+</div>
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary shadow-lg flex items-center justify-center cursor-move">
+<span class="material-symbols-outlined text-[20px]">add_location_alt</span>
+</div>
+</div>
+<!-- Leyenda Cartográfica Inferior Izquierda -->
+<div class="absolute bottom-space-md left-space-md bg-surface-container-lowest/95 backdrop-blur-md rounded-xl p-space-sm shadow-[0_4px_16px_-2px_rgba(22,54,40,0.12)] max-w-xs z-30 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Leyenda de Red</span>
+<span class="text-[10px] text-outline font-label-sm">Escala 1:50,000</span>
+</div>
+<div class="grid grid-cols-2 gap-x-3 gap-y-1.5 text-[11px] font-label-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<div class="w-3.5 h-3.5 rounded bg-secondary flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined text-[9px]">factory</span>
+</div>
+<span class="truncate">Planta procesadora</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3.5 h-3.5 rounded bg-primary flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined text-[9px]">coffee</span>
+</div>
+<span class="truncate">Finca cafetalera</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-4 h-1 bg-primary rounded-full shrink-0"></div>
+<span class="truncate">Vía pavimentada</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-4 h-1 border-b-2 border-dashed border-outline shrink-0"></div>
+<span class="truncate">Camino lastrado</span>
+</div>
+</div>
+<div class="pt-1 text-[10px] text-outline flex items-center justify-between">
+<span>Provincia de Loja • Zona Sur</span>
+<span class="font-mono">WGS84 / UTM 17S</span>
+</div>
+</div>
+<!-- Quick Action / Resumen de Flete Flotante (Inferior Derecha) -->
+<div class="absolute bottom-space-md right-space-md bg-surface-container-lowest/95 backdrop-blur-md rounded-xl p-space-sm shadow-[0_4px_16px_-2px_rgba(22,54,40,0.12)] z-30 flex items-center gap-3">
+<div class="flex flex-col">
+<span class="text-[10px] font-label-sm uppercase text-outline">Recepción Total Estimada</span>
+<span class="font-headline-sm text-headline-sm text-primary">8,450 <span class="font-body-sm text-[12px] font-normal text-on-surface-variant">kg procesados hoy</span></span>
+</div>
+<div class="h-8 w-[1px] bg-surface-container"></div>
+<button class="px-3 py-2 rounded-lg bg-surface-container-high hover:bg-primary hover:text-on-primary text-primary font-label-sm text-label-sm font-semibold transition-all flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>Reporte de Biomasa</span>
+</button>
+</div>
+</main>
+</div>
+<!-- MODAL: REGISTRO TÉCNICO DE NUEVA PLANTA (Formulario Detallado) -->
+<div class="hidden fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-xs flex items-center justify-center p-4" id="modal-form">
+<div class="bg-surface-container-lowest rounded-2xl shadow-[0_20px_40px_-8px_rgba(22,54,40,0.25)] w-full max-w-xl max-h-[90vh] overflow-y-auto p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-2 border-0">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-xl bg-secondary/15 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">add_business</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Registrar Nueva Planta de Procesamiento</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Centro de acopio, compostaje o transformación de biomasa</p>
+</div>
+</div>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" onclick="toggleModal('modal-form')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<form class="flex flex-col gap-space-sm" onsubmit="handleFormSubmit(event)">
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1">Nombre del Centro o Planta *</label>
+<input class="w-full px-3 py-2 bg-surface-container rounded-lg font-body-sm text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-secondary transition-all" placeholder="Ej. BioCompost Loja Central" required="" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1">Cantón / Parroquia *</label>
+<select class="w-full px-3 py-2 bg-surface-container rounded-lg font-body-sm text-on-surface focus:outline-none focus:bg-surface-container-lowest">
+<option>Catamayo</option>
+<option>Loja Cantón</option>
+<option>Malacatos</option>
+<option>Vilcabamba</option>
+<option>Chaguarpamba</option>
+<option>Paltas</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1">Altitud (msnm)</label>
+<input class="w-full px-3 py-2 bg-surface-container rounded-lg font-body-sm text-on-surface focus:outline-none focus:bg-surface-container-lowest" placeholder="Ej. 1350" type="number"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1">Tipo de Proceso Principal *</label>
+<select class="w-full px-3 py-2 bg-surface-container rounded-lg font-body-sm text-on-surface focus:outline-none focus:bg-surface-container-lowest">
+<option>Compostaje acelerado de pulpa</option>
+<option>Biodigestores (Biogás y Biol)</option>
+<option>Lombricultura y humus</option>
+<option>Biofertilizantes líquidos enriquecidos</option>
+<option>Secado y peletizado de cascarilla</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1">Capacidad Máxima (kg/día) *</label>
+<input class="w-full px-3 py-2 bg-surface-container rounded-lg font-body-sm text-on-surface focus:outline-none focus:bg-surface-container-lowest" placeholder="Ej. 2500" required="" type="number"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1">Responsable Técnico</label>
+<input class="w-full px-3 py-2 bg-surface-container rounded-lg font-body-sm text-on-surface focus:outline-none focus:bg-surface-container-lowest" placeholder="Ej. Ing. Patricia Benítez" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1">Teléfono / WhatsApp</label>
+<input class="w-full px-3 py-2 bg-surface-container rounded-lg font-body-sm text-on-surface focus:outline-none focus:bg-surface-container-lowest" placeholder="099..." type="tel"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-1">Estado de la Vía de Acceso</label>
+<select class="w-full px-3 py-2 bg-surface-container rounded-lg font-body-sm text-on-surface focus:outline-none focus:bg-surface-container-lowest">
+<option>Pavimentada / Tránsito pesado habilitado</option>
+<option>Lastrada en buen estado</option>
+<option>Tierra firme (precaución en invierno)</option>
+</select>
+</div>
+<div class="flex items-center justify-end gap-2 pt-space-sm border-t border-surface-container">
+<button class="px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container font-label-lg text-label-lg transition-colors" onclick="toggleModal('modal-form')" type="button">
+            Cancelar
+          </button>
+<button class="px-5 py-2 rounded-lg bg-secondary text-on-secondary font-label-lg text-label-lg font-semibold hover:bg-secondary/90 transition-all shadow-sm" type="submit">
+            Guardar Planta
+          </button>
+</div>
+</form>
+</div>
+</div>
+<!-- TOAST DE CONFIRMACIÓN -->
+<div class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-primary text-on-primary px-4 py-2.5 rounded-xl shadow-[0_12px_28px_rgba(2,52,35,0.3)] flex items-center gap-2.5 text-label-md" id="toast-action">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">check_circle</span>
+<span id="toast-message">Acción completada con éxito</span>
+</div>
+</div>
+<script>
+  // Control de Menú desplegable para agregar planta
+  const btnAdd = document.getElementById('btn-add-plant');
+  const addMenu = document.getElementById('add-plant-menu');
+
+  if (btnAdd && addMenu) {
+    btnAdd.addEventListener('click', (e) => {
+      e.stopPropagation();
+      addMenu.classList.toggle('hidden');
+    });
+
+    document.addEventListener('click', () => {
+      if (!addMenu.classList.contains('hidden')) {
+        addMenu.classList.add('hidden');
+      }
+    });
+  }
+
+  function toggleModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (modal) {
+      modal.classList.toggle('hidden');
+      if (!addMenu.classList.contains('hidden')) {
+        addMenu.classList.add('hidden');
+      }
+    }
+  }
+
+  function showToast(message) {
+    const toast = document.getElementById('toast-action');
+    const toastMsg = document.getElementById('toast-message');
+    if (toast && toastMsg) {
+      toastMsg.innerText = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3500);
+    }
+  }
+
+  function confirmDelete(plantName) {
+    if (confirm(`¿Está seguro de eliminar el registro de '${plantName}'? Esta acción recalculará las rutas de biomasa asociadas.`)) {
+      showToast(`Planta '${plantName}' eliminada del directorio`);
+    }
+  }
+
+  function panToPlant(lat, lng, name) {
+    showToast(`Enfocando mapa en ${name} (${lat}, ${lng})`);
+  }
+
+  function activateMapPinPlacement() {
+    if (addMenu) addMenu.classList.add('hidden');
+    const pinPrompt = document.getElementById('interactive-pin-prompt');
+    if (pinPrompt) {
+      pinPrompt.classList.remove('hidden');
+      showToast('Modo de marcado activo: Toca el mapa para fijar coordenadas de la nueva planta');
+    }
+  }
+
+  function deactivateMapPinPlacement() {
+    const pinPrompt = document.getElementById('interactive-pin-prompt');
+    if (pinPrompt) {
+      pinPrompt.classList.add('hidden');
+    }
+  }
+
+  function handleFormSubmit(e) {
+    e.preventDefault();
+    toggleModal('modal-form');
+    showToast('Nueva planta de valorización registrada con éxito en Catamayo / Loja');
+  }
+</script></main></div></body></html>

@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-container": "#8bbaa2", "on-error-container": "#93000a", "surface-dim": "#d2ddd5", "on-primary": "#ffffff", "on-tertiary-fixed-variant": "#185039", "on-secondary-fixed-variant": "#832700", "error-container": "#ffdad6", "inverse-primary": "#a1d1b8", "secondary-fixed": "#ffdbd0", "primary-fixed": "#bdedd3", "tertiary": "#003422", "primary-fixed-dim": "#a1d1b8", "on-tertiary-fixed": "#002114", "on-tertiary": "#ffffff", "tertiary-fixed": "#b6efd0", "surface-tint": "#3b6752", "outline-variant": "#c0c8c2", "tertiary-container": "#134c35", "secondary": "#a33d17", "on-secondary-container": "#6c1e00", "secondary-fixed-dim": "#ffb59d", "inverse-surface": "#29332d", "on-surface": "#141e19", "surface": "#f2fcf4", "surface-container-highest": "#dbe5dd", "outline": "#717973", "surface-variant": "#dbe5dd", "on-surface-variant": "#414944", "surface-container": "#e6f0e9", "background": "#f2fcf4", "on-primary-fixed": "#002114", "error": "#ba1a1a", "surface-container-lowest": "#ffffff", "on-background": "#141e19", "primary": "#023423", "on-tertiary-container": "#84bb9e", "on-secondary": "#ffffff", "surface-container-low": "#ecf6ee", "on-primary-fixed-variant": "#224f3c", "primary-container": "#1e4b38", "surface-container-high": "#e0ebe3", "on-error": "#ffffff", "on-secondary-fixed": "#390c00", "inverse-on-surface": "#e9f3eb", "tertiary-fixed-dim": "#9ad3b4", "surface-bright": "#f2fcf4", "secondary-container": "#fc7f54" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "space-md": "1rem", "gutter-desktop": "1.5rem", "margin-desktop": "2rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "margin": "1rem", "space-xs": "0.25rem", "gutter": "1rem" }, "fontFamily": { "label-sm": [ "Inter" ], "headline-xl-mobile": [ "Plus Jakarta Sans" ], "headline-xl": [ "Plus Jakarta Sans" ], "headline-md": [ "Plus Jakarta Sans" ], "headline-lg-mobile": [ "Plus Jakarta Sans" ], "body-md": [ "Inter" ], "headline-lg": [ "Plus Jakarta Sans" ], "label-lg": [ "Inter" ], "label-md": [ "Inter" ], "headline-sm": [ "Plus Jakarta Sans" ], "body-lg": [ "Inter" ], "body-sm": [ "Inter" ] }, "fontSize": { "label-sm": [ "11px", { "lineHeight": "14px", "fontWeight": "500" } ], "headline-xl-mobile": [ "28px", { "lineHeight": "36px", "fontWeight": "700" } ], "headline-xl": [ "36px", { "lineHeight": "44px", "fontWeight": "700" } ], "headline-md": [ "20px", { "lineHeight": "28px", "fontWeight": "600" } ], "headline-lg-mobile": [ "22px", { "lineHeight": "30px", "fontWeight": "600" } ], "body-md": [ "15px", { "lineHeight": "22px", "fontWeight": "400" } ], "headline-lg": [ "28px", { "lineHeight": "36px", "fontWeight": "700" } ], "label-lg": [ "14px", { "lineHeight": "20px", "fontWeight": "600" } ], "label-md": [ "12px", { "lineHeight": "16px", "fontWeight": "600" } ], "headline-sm": [ "16px", { "lineHeight": "24px", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "body-sm": [ "13px", { "lineHeight": "18px", "fontWeight": "400" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased min-h-screen"><aside class="fixed left-0 top-0 h-screen w-[260px] bg-surface-container-lowest border-r border-outline-variant/40 z-50 flex flex-col justify-between shadow-[0_4px_16px_-2px_rgba(22,54,40,0.06)]"><div class="flex flex-col"><div class="h-20 px-space-md flex items-center gap-space-sm border-b border-outline-variant/30"><img alt="Logo Ruta Ecológica Café" class="h-9 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3Gr_hzM_FIXTg_QBL1xXpQimeQTCUguRZjLybt8EGt8C72g2wIx8DF73KrjT5DnarGWT28eeFS43UFs4ydFhFgmLTQk_B33lvAQ_H4XfwQ1wrvE7_SBx4abny1LqalpEPIfv0cDPea9-9-kZeLJds0RRSHSBP0wey_tkTOvl10LQfYtlCZay8sZTTr7LlDua29xGGBXONG3I2Jm20mnqHck2W7qaJxQdxodk5nGc"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-primary tracking-tight truncate">Ruta Ecológica Café</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">PROVINCIA DE LOJA</span></div></div><div class="px-space-md pt-space-lg"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider px-space-sm mb-space-xs block">Operación Logística</span><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="planificar-ruta" href="#"><span class="material-symbols-outlined text-[20px]">alt_route</span><span class="font-label-lg text-label-lg">Planificar ruta</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="fincas" href="#"><span class="material-symbols-outlined text-[20px]">agriculture</span><span class="font-label-lg text-label-lg">Fincas</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="plantas" href="#"><span class="material-symbols-outlined text-[20px]">factory</span><span class="font-label-lg text-label-lg">Plantas</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="historial" href="#"><span class="material-symbols-outlined text-[20px]">history</span><span class="font-label-lg text-label-lg">Historial</span></a></nav></div></div><div class="p-space-md border-t border-outline-variant/30 bg-surface-container-low/50"><div class="bg-surface-container-lowest border border-outline-variant/50 rounded-lg p-space-sm flex items-start gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px] mt-0.5 flex-shrink-0">route</span><div class="flex flex-col flex-1 min-w-0"><div class="flex items-center justify-between gap-space-xs"><span class="font-label-sm text-label-sm text-primary font-semibold truncate">Red Vial Loja</span><span class="inline-flex items-center px-1.5 py-0.5 rounded-full text-[10px] font-medium bg-[#DCFCE7] text-[#15803D]"><span class="w-1.5 h-1.5 rounded-full bg-[#16A34A] mr-1"></span>Activa</span></div><div class="flex items-center justify-between mt-1 text-on-surface-variant"><span class="font-label-sm text-label-sm text-outline truncate">OSRM / Dijkstra v2.4</span><span class="material-symbols-outlined text-[14px] text-outline" title="Motor de enrutamiento topográfico abierto">info</span></div></div></div></div></aside><div class="pl-[260px] min-h-screen flex flex-col"><main class="relative w-full flex-1 bg-surface"><div class="flex flex-col w-full">
+<div class="p-space-lg flex flex-col gap-space-lg w-full max-w-[1720px] mx-auto">
+<!-- 1. ENCABEZADO Y RESUMEN KPI -->
+<header class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="inline-flex items-center gap-space-xs text-primary font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+<span class="material-symbols-outlined text-[16px] text-primary">analytics</span>
+          Bitácora Agro-Logística Cantonal
+        </div>
+<h1 class="font-headline-xl text-headline-xl text-primary tracking-tight">Historial de Evaluaciones y Rutas</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Bitácora de viajes planificados, ahorro de huella de carbono y control de calidad de biomasa cafetalera y bananera en los valles interandinos de Loja.
+        </p>
+</div>
+<div class="flex items-center gap-space-sm flex-shrink-0">
+<button class="inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container text-primary hover:bg-surface-container-high transition-colors font-label-lg text-label-lg shadow-sm" onclick="exportDataNotification()">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Exportar bitácora (CSV/PDF)</span>
+</button>
+<button class="inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-secondary text-on-secondary hover:bg-secondary-container hover:text-on-secondary-container transition-all font-label-lg text-label-lg shadow-md hover:shadow-lg">
+<span class="material-symbols-outlined text-[18px]">add_road</span>
+<span>Nueva evaluación</span>
+</button>
+</div>
+</header>
+<!-- KPI CARDS -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Tarjeta 1 -->
+<div class="relative overflow-hidden bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Total de Evaluaciones</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">124</span>
+<span class="font-label-md text-label-md text-on-surface-variant">despachos</span>
+</div>
+</div>
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">local_shipping</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="inline-flex items-center gap-1 font-semibold text-primary">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+            +18 este mes
+          </span>
+<span class="text-outline">Microcuenca Malacatos-Catamayo</span>
+</div>
+</div>
+<!-- Tarjeta 2 -->
+<div class="relative overflow-hidden bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">CO₂ Promedio por Viaje</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">6.8</span>
+<span class="font-label-lg text-label-lg text-primary font-semibold">kg CO₂</span>
+</div>
+</div>
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[24px]">eco</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between font-label-sm text-label-sm">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-primary font-semibold">
+<span class="material-symbols-outlined text-[14px] mr-1">arrow_downward</span>
+            -35% vs rutas tradicionales
+          </span>
+<span class="text-outline">Ahorro neto: 434 kg</span>
+</div>
+</div>
+<!-- Tarjeta 3 -->
+<div class="relative overflow-hidden bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Riesgo Promedio de Deterioro</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">18%</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+                Calidad preservada
+              </span>
+</div>
+</div>
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+</div>
+<div class="mt-space-md flex flex-col gap-1.5">
+<div class="w-full bg-surface-container rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full" style="width: 18%"></div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm text-outline">
+<span>Riesgo Bajo / Óptimo (&lt;25%)</span>
+<span class="font-semibold text-primary">Sin pérdidas fermentativas</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 2. BARRA DE FILTROS Y ORDENAMIENTO ALGORÍTMICO -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-md">
+<!-- Filtros principales en Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-space-sm items-center">
+<!-- Finca -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Finca Origen</label>
+<div class="relative">
+<select class="w-full h-11 pl-3 pr-8 rounded-lg bg-surface text-on-surface font-body-sm text-body-sm appearance-none focus:outline-none focus:ring-2 focus:ring-primary shadow-sm cursor-pointer">
+<option value="all">Todas las fincas</option>
+<option selected="" value="f1">Finca San Pedro (Vilcabamba)</option>
+<option value="f2">Finca El Paraíso (Cajanuma)</option>
+<option value="f3">Hacienda La Florida (Malacatos)</option>
+<option value="f4">Finca Santa Elena (Yangana)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-3 text-[18px] pointer-events-none text-outline">expand_more</span>
+</div>
+</div>
+<!-- Planta -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Planta Destino</label>
+<div class="relative">
+<select class="w-full h-11 pl-3 pr-8 rounded-lg bg-surface text-on-surface font-body-sm text-body-sm appearance-none focus:outline-none focus:ring-2 focus:ring-primary shadow-sm cursor-pointer">
+<option value="all">Todas las plantas</option>
+<option selected="" value="p1">BioLoja Planta Central (Catamayo)</option>
+<option value="p2">Planta Biofertilizantes del Sur (Malacatos)</option>
+<option value="p3">EcoCompost Paso Cajanuma</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-3 text-[18px] pointer-events-none text-outline">expand_more</span>
+</div>
+</div>
+<!-- Producto -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Biomasa / Residuo</label>
+<div class="relative">
+<select class="w-full h-11 pl-3 pr-8 rounded-lg bg-surface text-on-surface font-body-sm text-body-sm appearance-none focus:outline-none focus:ring-2 focus:ring-primary shadow-sm cursor-pointer">
+<option value="all">Todos los productos</option>
+<option selected="" value="prod1">Pulpa de café fresca</option>
+<option value="prod2">Banano / Raquis</option>
+<option value="prod3">Café arábico y mucílago</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-3 text-[18px] pointer-events-none text-outline">expand_more</span>
+</div>
+</div>
+<!-- Rango Fechas -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Período Temporal</label>
+<div class="relative">
+<select class="w-full h-11 pl-3 pr-8 rounded-lg bg-surface text-on-surface font-body-sm text-body-sm appearance-none focus:outline-none focus:ring-2 focus:ring-primary shadow-sm cursor-pointer">
+<option value="30">Últimos 30 días</option>
+<option value="today">Hoy</option>
+<option value="week">Esta semana</option>
+<option value="2024">Todo el año 2024</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-3 text-[18px] pointer-events-none text-outline">calendar_today</span>
+</div>
+</div>
+<!-- Búsqueda rápida -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Búsqueda rápida</label>
+<div class="relative">
+<input class="w-full h-11 pl-9 pr-3 rounded-lg bg-surface text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" placeholder="REC-2024-0124 o vía..." type="text"/>
+<span class="material-symbols-outlined absolute left-2.5 top-3 text-[18px] text-outline">search</span>
+</div>
+</div>
+</div>
+<!-- Algoritmos y Ordenamiento -->
+<div class="pt-space-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-space-sm bg-surface-container-low p-space-sm rounded-lg">
+<div class="flex flex-wrap items-center gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm font-semibold text-primary">Ordenar por:</span>
+<select class="h-9 px-3 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md appearance-none focus:outline-none shadow-sm cursor-pointer pr-7 relative">
+<option>Más reciente</option>
+<option>Menor riesgo</option>
+<option>Menos CO₂</option>
+<option>Menor distancia</option>
+<option>Mejor puntaje Eco-Score</option>
+</select>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm font-semibold text-primary">Algoritmo de ordenamiento:</span>
+<div class="inline-flex rounded-lg bg-surface-container p-0.5">
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest text-primary font-label-sm text-label-sm font-semibold shadow-xs">
+                MergeSort (Estable)
+              </button>
+<button class="px-2.5 py-1 rounded text-on-surface-variant hover:text-primary font-label-sm text-label-sm transition-colors">
+                QuickSort (In-place)
+              </button>
+</div>
+</div>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-medium">
+<span class="text-[13px]">⚡</span>
+<span>Ordenado con <strong>MergeSort en 0.8 ms</strong> (124 registros analizados) — Complejidad <code>O(n log n)</code></span>
+</div>
+</div>
+</section>
+<!-- 3. CUERPO PRINCIPAL: TABLA DE HISTORIAL + PANEL LATERAL (Split View) -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- COLUMNA IZQUIERDA: TABLA (aprox 65% / 8 cols en 12-col grid) -->
+<div class="xl:col-span-8 flex flex-col gap-space-sm bg-surface-container-lowest rounded-xl p-space-md shadow-sm overflow-hidden">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary">Registro de Salidas y Rutas Optimizadas</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">8 de 124</span>
+</div>
+<div class="flex items-center gap-space-xs text-outline font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>Columnas activas: 9</span>
+</div>
+</div>
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left border-collapse min-w-[840px]">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3 px-3 rounded-l-lg">Fecha y Hora</th>
+<th class="py-3 px-3">Origen → Destino</th>
+<th class="py-3 px-3">Carga / Biomasa</th>
+<th class="py-3 px-3">Algoritmo</th>
+<th class="py-3 px-3">Dist. / Tiempo</th>
+<th class="py-3 px-3">CO₂</th>
+<th class="py-3 px-3">Riesgo</th>
+<th class="py-3 px-3">Vía</th>
+<th class="py-3 px-3 rounded-r-lg text-right">Eco-Score</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-body-sm text-on-surface">
+<!-- Fila 1: SELECCIONADA ACTIVAMENTE -->
+<tr class="cursor-pointer bg-primary-fixed/20 shadow-sm transition-all hover:bg-primary-fixed/30 rounded-lg group" onclick="selectRow(1)">
+<td class="py-3.5 px-3 font-semibold text-primary rounded-l-lg">
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-6 rounded-full bg-secondary"></span>
+<div>
+<div>24 Oct 2024</div>
+<span class="font-label-sm text-label-sm text-outline">08:30 ECT</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-medium text-primary flex items-center gap-1">
+<span>Finca San Pedro</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">arrow_forward</span>
+</div>
+<div class="text-outline font-label-sm text-label-sm">BioLoja Catamayo</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                    Pulpa • 850 kg
+                  </span>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-medium text-primary">Dijkstra</div>
+<span class="font-label-sm text-label-sm text-outline">Eco-Directa</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-semibold text-on-surface">42.8 km</div>
+<span class="font-label-sm text-label-sm text-outline">58 min</span>
+</td>
+<td class="py-3.5 px-3">
+<span class="font-semibold text-primary">6.4 kg</span>
+<div class="font-label-sm text-label-sm text-primary flex items-center text-[10px]">
+<span class="material-symbols-outlined text-[12px]">eco</span> -38%
+                  </div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5">
+<span class="font-semibold text-primary">14%</span>
+<div class="w-10 bg-surface-container rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-1.5 rounded-full" style="width: 14%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-medium">
+                    85% Asfaltada
+                  </span>
+</td>
+<td class="py-3.5 px-3 rounded-r-lg text-right">
+<span class="inline-flex items-center px-2 py-1 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-bold shadow-xs">
+                    94/100
+                  </span>
+</td>
+</tr>
+<!-- Fila 2 -->
+<tr class="cursor-pointer hover:bg-surface-container-low transition-colors" onclick="selectRow(2)">
+<td class="py-3.5 px-3 font-medium">
+<div>23 Oct 2024</div>
+<span class="font-label-sm text-label-sm text-outline">14:15 ECT</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-medium text-on-surface flex items-center gap-1">
+<span>Hda. La Florida</span>
+<span class="material-symbols-outlined text-[14px] text-outline">arrow_forward</span>
+</div>
+<div class="text-outline font-label-sm text-label-sm">Biofertilizantes Sur</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">
+                    Banano • 1,200 kg
+                  </span>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-medium">OSRM Topo</div>
+<span class="font-label-sm text-label-sm text-outline">Vía Rural</span>
+</td>
+<td class="py-3.5 px-3">
+<div>28.4 km</div>
+<span class="font-label-sm text-label-sm text-outline">41 min</span>
+</td>
+<td class="py-3.5 px-3">
+<span>5.1 kg</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5">
+<span class="font-semibold text-primary">19%</span>
+<div class="w-10 bg-surface-container rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-1.5 rounded-full" style="width: 19%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-outline font-label-sm text-label-sm">
+                    70% Pavimentada
+                  </span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<span class="inline-flex items-center px-2 py-1 rounded-lg bg-surface-container text-primary font-label-sm text-label-sm font-semibold">
+                    89/100
+                  </span>
+</td>
+</tr>
+<!-- Fila 3 -->
+<tr class="cursor-pointer hover:bg-surface-container-low transition-colors" onclick="selectRow(3)">
+<td class="py-3.5 px-3 font-medium">
+<div>23 Oct 2024</div>
+<span class="font-label-sm text-label-sm text-outline">09:00 ECT</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-medium text-on-surface flex items-center gap-1">
+<span>Finca El Paraíso</span>
+<span class="material-symbols-outlined text-[14px] text-outline">arrow_forward</span>
+</div>
+<div class="text-outline font-label-sm text-label-sm">EcoCompost Cajanuma</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+                    Mucílago • 420 kg
+                  </span>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-medium">Dijkstra</div>
+<span class="font-label-sm text-label-sm text-outline">Prioridad Calidad</span>
+</td>
+<td class="py-3.5 px-3">
+<div>18.2 km</div>
+<span class="font-label-sm text-label-sm text-outline">29 min</span>
+</td>
+<td class="py-3.5 px-3">
+<span>3.2 kg</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5">
+<span class="font-semibold text-primary">11%</span>
+<div class="w-10 bg-surface-container rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-1.5 rounded-full" style="width: 11%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-medium">
+                    92% Asfaltada
+                  </span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<span class="inline-flex items-center px-2 py-1 rounded-lg bg-surface-container text-primary font-label-sm text-label-sm font-semibold">
+                    96/100
+                  </span>
+</td>
+</tr>
+<!-- Fila 4 -->
+<tr class="cursor-pointer hover:bg-surface-container-low transition-colors" onclick="selectRow(4)">
+<td class="py-3.5 px-3 font-medium">
+<div>22 Oct 2024</div>
+<span class="font-label-sm text-label-sm text-outline">16:45 ECT</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-medium text-on-surface flex items-center gap-1">
+<span>Finca Santa Elena</span>
+<span class="material-symbols-outlined text-[14px] text-outline">arrow_forward</span>
+</div>
+<div class="text-outline font-label-sm text-label-sm">BioLoja Catamayo</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+                    Pulpa • 950 kg
+                  </span>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-medium">OSRM Estándar</div>
+<span class="font-label-sm text-label-sm text-outline">Troncal E35</span>
+</td>
+<td class="py-3.5 px-3">
+<div>64.7 km</div>
+<span class="font-label-sm text-label-sm text-outline">1h 22m</span>
+</td>
+<td class="py-3.5 px-3">
+<span class="text-error font-medium">10.8 kg</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5">
+<span class="font-semibold text-secondary">31%</span>
+<div class="w-10 bg-surface-container rounded-full h-1.5 overflow-hidden">
+<div class="bg-secondary h-1.5 rounded-full" style="width: 31%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-outline font-label-sm text-label-sm">
+                    Vía lastrada 20%
+                  </span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<span class="inline-flex items-center px-2 py-1 rounded-lg bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+                    78/100
+                  </span>
+</td>
+</tr>
+<!-- Fila 5 -->
+<tr class="cursor-pointer hover:bg-surface-container-low transition-colors" onclick="selectRow(5)">
+<td class="py-3.5 px-3 font-medium">
+<div>21 Oct 2024</div>
+<span class="font-label-sm text-label-sm text-outline">11:10 ECT</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-medium text-on-surface flex items-center gap-1">
+<span>Finca San Pedro</span>
+<span class="material-symbols-outlined text-[14px] text-outline">arrow_forward</span>
+</div>
+<div class="text-outline font-label-sm text-label-sm">Biofertilizantes Sur</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">
+                    Raquis • 680 kg
+                  </span>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-medium">Dijkstra</div>
+<span class="font-label-sm text-label-sm text-outline">Bajo Gradiente</span>
+</td>
+<td class="py-3.5 px-3">
+<div>19.5 km</div>
+<span class="font-label-sm text-label-sm text-outline">32 min</span>
+</td>
+<td class="py-3.5 px-3">
+<span>3.6 kg</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5">
+<span class="font-semibold text-primary">12%</span>
+<div class="w-10 bg-surface-container rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-1.5 rounded-full" style="width: 12%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-medium">
+                    80% Asfaltada
+                  </span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<span class="inline-flex items-center px-2 py-1 rounded-lg bg-surface-container text-primary font-label-sm text-label-sm font-semibold">
+                    92/100
+                  </span>
+</td>
+</tr>
+<!-- Fila 6 -->
+<tr class="cursor-pointer hover:bg-surface-container-low transition-colors" onclick="selectRow(6)">
+<td class="py-3.5 px-3 font-medium">
+<div>20 Oct 2024</div>
+<span class="font-label-sm text-label-sm text-outline">07:20 ECT</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-medium text-on-surface flex items-center gap-1">
+<span>Hda. La Florida</span>
+<span class="material-symbols-outlined text-[14px] text-outline">arrow_forward</span>
+</div>
+<div class="text-outline font-label-sm text-label-sm">BioLoja Catamayo</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+                    Pulpa • 1,100 kg
+                  </span>
+</td>
+<td class="py-3.5 px-3">
+<div class="font-medium">Dijkstra</div>
+<span class="font-label-sm text-label-sm text-outline">Eco-Directa</span>
+</td>
+<td class="py-3.5 px-3">
+<div>38.2 km</div>
+<span class="font-label-sm text-label-sm text-outline">53 min</span>
+</td>
+<td class="py-3.5 px-3">
+<span>5.9 kg</span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5">
+<span class="font-semibold text-primary">16%</span>
+<div class="w-10 bg-surface-container rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-1.5 rounded-full" style="width: 16%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-medium">
+                    88% Asfaltada
+                  </span>
+</td>
+<td class="py-3.5 px-3 text-right">
+<span class="inline-flex items-center px-2 py-1 rounded-lg bg-surface-container text-primary font-label-sm text-label-sm font-semibold">
+                    93/100
+                  </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Paginación -->
+<div class="pt-space-sm flex flex-col sm:flex-row items-center justify-between gap-space-sm font-label-sm text-label-sm text-on-surface-variant">
+<div>
+            Mostrando <span class="font-bold text-primary">1 - 6</span> de <span class="font-bold text-primary">124</span> evaluaciones archivadas
+          </div>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-outline hover:text-primary disabled:opacity-40" disabled="">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-primary text-on-primary font-semibold flex items-center justify-center shadow-xs">
+              1
+            </button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container flex items-center justify-center font-medium">
+              2
+            </button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container flex items-center justify-center font-medium">
+              3
+            </button>
+<span class="px-1 text-outline">...</span>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container flex items-center justify-center font-medium">
+              16
+            </button>
+<button class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary hover:bg-surface-container-high">
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- COLUMNA DERECHA: PANEL DE DETALLE DE LA EVALUACIÓN SELECCIONADA (aprox 35% / 4 cols) -->
+<aside class="xl:col-span-4 flex flex-col gap-space-md bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<!-- Encabezado del Detalle -->
+<div class="flex items-start justify-between pb-space-xs">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-headline-sm text-headline-sm text-primary">#REC-2024-0124</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Vilcabamba ➔ Catamayo • Prioridad Bioquímica</span>
+</div>
+<div class="flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-outline hover:text-primary hover:bg-surface-container transition-colors" title="Expandir vista completa">
+<span class="material-symbols-outlined text-[18px]">open_in_full</span>
+</button>
+<button class="p-1.5 rounded-lg text-outline hover:text-primary hover:bg-surface-container transition-colors" title="Cerrar panel">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<!-- Mini Mapa Estilizado GIS con Marcadores Semánticos -->
+<div class="relative w-full h-64 rounded-xl overflow-hidden bg-surface-container shadow-inner">
+<div class="w-full h-full bg-cover bg-center" data-location="Vilcabamba, Loja, Ecuador" style=""></div>
+<!-- Capa interactiva de marcadores cartográficos Loja -->
+<div class="absolute inset-0 pointer-events-none p-space-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<!-- Pin Origen: San Pedro -->
+<div class="pointer-events-auto bg-surface-container-lowest/95 backdrop-blur-md px-2.5 py-1.5 rounded-lg shadow-md flex items-center gap-1.5">
+<div class="w-5 h-5 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[12px]">eco</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-primary leading-tight">Finca San Pedro</span>
+<span class="text-[10px] text-outline leading-tight">1,740 msnm</span>
+</div>
+</div>
+<!-- Badge Clima y Altimetría -->
+<div class="bg-surface-container-lowest/90 backdrop-blur-md px-2 py-1 rounded-md shadow-xs flex items-center gap-1 text-[11px] font-medium text-primary">
+<span class="material-symbols-outlined text-[14px] text-secondary">cloud</span>
+<span>21°C • Llovizna</span>
+</div>
+</div>
+<!-- Pin Destino: BioLoja Catamayo -->
+<div class="flex items-end justify-between">
+<div class="pointer-events-auto bg-surface-container-lowest/95 backdrop-blur-md px-2.5 py-1.5 rounded-lg shadow-md flex items-center gap-1.5">
+<div class="w-5 h-5 rounded-full bg-secondary flex items-center justify-center text-on-secondary">
+<span class="material-symbols-outlined text-[12px]">factory</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-secondary leading-tight">BioLoja Central</span>
+<span class="text-[10px] text-outline leading-tight">Catamayo (1,230 m)</span>
+</div>
+</div>
+<!-- HUD Rápido de ruta -->
+<div class="bg-primary text-on-primary px-2.5 py-1 rounded-lg text-label-sm font-label-sm shadow-md font-semibold">
+                42.8 km • Dijkstra
+              </div>
+</div>
+</div>
+</div>
+<!-- Altimetría y Desnivel Visual -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-outline uppercase tracking-wider">Perfil Altimétrico</span>
+<span class="font-semibold text-primary">Desnivel Neto: -510 m (Favorable)</span>
+</div>
+<!-- Mini SVG Sparkline de Terreno -->
+<div class="w-full h-8 flex items-end">
+<svg class="w-full h-7 overflow-visible" preserveaspectratio="none" viewbox="0 0 200 30">
+<defs>
+<lineargradient id="altitudeGrad" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#023423" stop-opacity="0.8"></stop>
+<stop offset="50%" stop-color="#1e4b38" stop-opacity="0.6"></stop>
+<stop offset="100%" stop-color="#a33d17" stop-opacity="0.8"></stop>
+</lineargradient>
+</defs>
+<path d="M0,5 Q40,0 80,14 T160,20 L200,28" fill="none" stroke="url(#altitudeGrad)" stroke-linecap="round" stroke-width="2.5"></path>
+<circle cx="0" cy="5" fill="#023423" r="3"></circle>
+<circle cx="200" cy="28" fill="#a33d17" r="3"></circle>
+</svg>
+</div>
+<div class="flex justify-between text-[11px] text-outline">
+<span>Vilcabamba (1,740m)</span>
+<span>Abra Cajanuma (2,100m)</span>
+<span>Catamayo (1,230m)</span>
+</div>
+</div>
+<!-- Desglose Técnico Multicriterio -->
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">
+            Matriz Multicriterio Ponderada
+          </span>
+<!-- Factor 1: Huella de Carbono -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">co2</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Emisiones CO₂</span>
+<span class="text-label-sm text-label-sm text-outline">Ruta regular: 10.3 kg</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">6.4 kg</span>
+<div class="font-label-sm text-label-sm text-primary font-semibold">-3.9 kg evitados</div>
+</div>
+</div>
+<!-- Factor 2: Riesgo de Fermentación -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">science</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Riesgo Fermentación</span>
+<span class="text-label-sm text-label-sm text-outline">Ventana crítica: &lt; 5 hrs</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">14%</span>
+<div class="font-label-sm text-label-sm text-primary font-semibold">Llegada antes 14:00</div>
+</div>
+</div>
+<!-- Factor 3: Infraestructura Vial Transitada -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="font-semibold text-primary">Vías Transitadas</span>
+<span class="text-outline">Condición Óptima</span>
+</div>
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-primary font-label-sm text-label-sm font-medium">
+                Troncal de la Sierra E35 (36 km)
+              </span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm">
+                Ramal Vilcabamba (6.8 km)
+              </span>
+</div>
+</div>
+<!-- Fórmula de Costo Algorítmico -->
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col gap-1 text-[11px] font-mono text-on-surface-variant">
+<div class="font-semibold text-primary font-sans text-label-sm">Función Objetivo Dijkstra:</div>
+<code class="text-primary font-semibold">Costo = 0.4(Dist) + 0.3(CO₂) + 0.3(Riesgo)</code>
+<span class="text-outline font-sans">Optimizó la pendiente descendente para ahorrar freno motor y degradación térmica de la pulpa fresca.</span>
+</div>
+</div>
+<!-- Botones de Acción de Detalle -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="inline-flex items-center justify-center gap-1.5 px-space-sm py-space-sm rounded-lg bg-surface-container text-primary hover:bg-surface-container-high transition-colors font-label-md text-label-md font-semibold" onclick="alert('Generando hoja de ruta oficial para transportista...')">
+<span class="material-symbols-outlined text-[16px]">picture_as_pdf</span>
+<span>Hoja de Ruta</span>
+</button>
+<button class="inline-flex items-center justify-center gap-1.5 px-space-sm py-space-sm rounded-lg bg-surface-container text-primary hover:bg-surface-container-high transition-colors font-label-md text-label-md font-semibold" onclick="alert('Mostrando instrucciones de navegación turno a turno...')">
+<span class="material-symbols-outlined text-[16px]">turn_sharp_right</span>
+<span>Guía paso a paso</span>
+</button>
+</div>
+<button class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded-lg bg-secondary text-on-secondary hover:bg-secondary-container hover:text-on-secondary-container transition-all font-label-lg text-label-lg shadow-sm">
+<span class="material-symbols-outlined text-[18px]">replay</span>
+<span>Re-calcular o repetir ruta</span>
+</button>
+</div>
+</aside>
+</div>
+</div>
+</div>
+<script>
+  function selectRow(id) {
+    console.log("Fila de evaluación seleccionada:", id);
+  }
+  function exportDataNotification() {
+    alert("Exportando bitácora completa de 124 evaluaciones en formato CSV compatible con SIG y hojas de cálculo.");
+  }
+</script></main></div></body></html>
