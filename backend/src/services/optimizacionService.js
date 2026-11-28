@@ -46,6 +46,11 @@ async function evaluarRutas(origen, destino, perfilProducto) {
   // Pesos por producto (opcional). Si el perfil no los declara, se usan los globales.
   const pesos = perfilProducto.pesosOptimizacion ?? PESOS;
 
+/**
+ * Evalúa una lista de rutas ya obtenidas (de OSRM o calculadas con Dijkstra),
+ * les asigna el puntaje ecológico y las ordena con MergeSort.
+ */
+async function evaluarListaDeRutas(rutas, producto = 'cafe') {
   const rutasEvaluadas = await Promise.all(
     rutas.map((ruta) => evaluarRutaIndividual(ruta, perfilProducto))
   );
@@ -144,6 +149,7 @@ async function evaluarRutaIndividual(ruta, perfilProducto) {
     factorRiesgoCarretera,
     riesgoDeterioro,
     emisionesCO2Kg,
+    ...(ruta.esDijkstra ? { esDijkstra: true } : {}),
   };
 }
 
